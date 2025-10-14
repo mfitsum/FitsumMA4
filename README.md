@@ -1,5 +1,5 @@
 # LinkedList Integer Sort Program
-This program sorts a list of integers and converts them into a LinkedList using the Java Collections framewrok
+This program sorts a list of integers and converts them into a LinkedList using the Java Collections framework
 ## Run Program
 ```console
 java NumList
